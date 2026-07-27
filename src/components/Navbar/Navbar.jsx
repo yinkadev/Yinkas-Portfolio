@@ -22,7 +22,7 @@ function Navbar() {
             <a href="/">
               {" "}
               <div className="text-bgColor1 cursive font-extrabold text-[27px] underline">
-                Olayinka Aliu
+               Oluwabunmi Aliu
               </div>
               {/* <img
                 className="rounded-[10px] h-[70px] w-[60px]"
@@ -76,7 +76,7 @@ function Navbar() {
       )}
       <div className="sticky top-0 z-40 bg-bgColor1 h-[150px] flex justify-between px-[16px] items-center md:mx-[5%] lg:pt-[3%] lg:h-[200px]">
         <div className="text-white cursive font-extrabold text-[27px] underline lg:text-[45px]">
-          Olayinka Aliu
+         Oluwabunmi Aliu
         </div>
         {/* <img
           className="rounded-[10px] h-[100px] w-[90px] lg:w-[130px] lg:h-[140px]"
